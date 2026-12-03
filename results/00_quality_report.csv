@@ -1,0 +1,8 @@
+variable,days,first,last,cells_in_nigeria,missing_values_in_nigeria_before,cells_with_any_missing,cells_all_missing,missing_values_in_nigeria_after
+tmax,16436,1981-01-01,2025-12-31,1307,0,0,0,0
+tmin,16436,1981-01-01,2025-12-31,1307,0,0,0,0
+td,16436,1981-01-01,2025-12-31,1307,0,0,0,0
+smrz,16436,1981-01-01,2025-12-31,1307,0,0,0,0
+ef,16436,1981-01-01,2025-12-31,1307,2,2,0,0
+pet,16436,1981-01-01,2025-12-31,1307,0,0,0,0
+pr,16436,1981-01-01,2025-12-31,1307,0,0,0,0

@@ -1,0 +1,30 @@
+{
+  "tmax": {
+    "filled_values": 0,
+    "unfilled_values": 0
+  },
+  "tmin": {
+    "filled_values": 0,
+    "unfilled_values": 0
+  },
+  "td": {
+    "filled_values": 0,
+    "unfilled_values": 0
+  },
+  "smrz": {
+    "filled_values": 0,
+    "unfilled_values": 0
+  },
+  "ef": {
+    "filled_values": 3,
+    "unfilled_values": 0
+  },
+  "pet": {
+    "filled_values": 0,
+    "unfilled_values": 0
+  },
+  "pr": {
+    "filled_values": 0,
+    "unfilled_values": 0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Code and data for: Warming without drying: an abrupt rise in compound drought-heatwave events across Nigeria, 1981-2025",
+  "upload_type": "software",
+  "description": "Google Earth Engine export scripts, Python analysis code (copula-based daily compound drought-heatwave index, event detection, trend tests, land-atmosphere coupling, XGBoost-SHAP drivers, SPEI-30 robustness check), QGIS map scripts, gridded GeoTIFF outputs (0.25 degree) and tables for Nigeria, 1981-2025. Code is released under the MIT licence; derived data and figures under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Waheeb, Temitope Benedict",
+      "affiliation": "Department of Geography, University of Ibadan",
+      "orcid": "0009-0009-2401-6481"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["compound extremes", "drought", "heatwave", "copula", "Google Earth Engine", "Nigeria", "West Africa"],
+  "access_right": "open"
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Warming without drying: an abrupt rise in compound drought-heatwave events across Nigeria, 1981-2025"
+authors:
+  - family-names: Waheeb
+    given-names: Temitope Benedict
+    affiliation: "Department of Geography, University of Ibadan, Ibadan, Oyo State, Nigeria"
+    orcid: "https://orcid.org/0009-0009-2401-6481"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+keywords:
+  - compound extremes
+  - drought
+  - heatwave
+  - copula
+  - Google Earth Engine
+  - Nigeria

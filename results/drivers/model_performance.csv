@@ -1,0 +1,7 @@
+,0
+temporal_holdout_2016_2025,"{'R2': -0.050408124923706055, 'Poisson_deviance': 11.989311218261719, 'R2_climatology': -0.12295234911033615, 'Poisson_dev_climatology': 14.248401207728971}"
+temporal_holdout_zone_monthly_R2,"{'Coastal Forest': {'model': -0.05010116100311279, 'climatology': -0.20656169238350186}, 'Derived Savanna': {'model': -0.29961204528808594, 'climatology': -0.3803850909958115}, 'Northern Guinea': {'model': -0.24218380451202393, 'climatology': -0.24642063732734032}, 'Sahel': {'model': 0.1810874342918396, 'climatology': -0.18090213452441106}, 'Southern Guinea': {'model': -0.4377322196960449, 'climatology': -0.4923934337639866}, 'Sudan': {'model': 0.06107527017593384, 'climatology': -0.03919269958090732}}"
+spatial_block_cv,"{'R2': 0.5850423812866211, 'Poisson_deviance': 2.4208434581756593}"
+blocked_year_cv_mean,"{'R2': 0.12613946199417114, 'Poisson_deviance': 5.909797096252442, 'R2_climatology': -0.1350578418797001, 'Poisson_dev_climatology': 8.345114034124606}"
+blocked_year_cv_zone_monthly_R2,"{'Coastal Forest': 0.17151968183533606, 'Derived Savanna': 0.13728800863590163, 'Northern Guinea': 0.09048649491722405, 'Sahel': 0.19303524134389338, 'Southern Guinea': 0.07165574753564052, 'Sudan': 0.17451288848004498}"
+blocked_year_cv_zone_annual_r,"{'Coastal Forest': 0.5730409293145854, 'Derived Savanna': 0.5457481516438255, 'Northern Guinea': 0.5868071996097667, 'Sahel': 0.6236586014546299, 'Southern Guinea': 0.6305714519308689, 'Sudan': 0.6283606539443306}"
