@@ -6,10 +6,10 @@ authors:
     given-names: Temitope Benedict
     affiliation: "Department of Geography, University of Ibadan, Ibadan, Oyo State, Nigeria"
     orcid: "https://orcid.org/0009-0009-2401-6481"
-version: 1.0.0
+version: 1.2.0
 date-released: 2026-12-03
 license: MIT
-doi: 10.5281/zenodo.24774094
+doi: 10.5281/zenodo.24774485
 repository-code: "https://github.com/Bherney/cdhe-nigeria"
 keywords:
   - compound extremes
