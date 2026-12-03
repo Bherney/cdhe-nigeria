@@ -4,3 +4,4 @@ data/
 qgis/figures/
 *.qgz
 *.aux.xml
+results/monthly_panel.npz

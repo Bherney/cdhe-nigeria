@@ -15,7 +15,7 @@ The study builds a daily standardised compound drought–heatwave index (SCDHI) 
 | `gee/` | Google Earth Engine scripts that reduce ERA5-Land, CHIRPS, MODIS, OISST, Copernicus land cover and GMTED2010 to the 0.25° Nigeria grid and export them as GeoTIFFs |
 | `python/` | `cdhe_analysis.py` (index, events, trends, coupling, exposure), `cdhe_drivers_xgb_shap.py` (XGBoost–SHAP drivers) and `cdhe_robustness_spei.py` (SPEI-30 check) |
 | `qgis/` | PyQGIS scripts that draw the study-area map (Fig. 1) and the result maps (Figs 3–6), with the boundary layers they use |
-| `results/` | Outputs: tables (CSV), gridded maps (`maps_for_arcgis/`, GeoTIFF, EPSG:4326), driver and robustness results |
+| `results/` | Outputs: tables (CSV), gridded maps (`maps_for_arcgis/`, GeoTIFF, EPSG:4326), driver and robustness results. The intermediate monthly panel used by the drivers model (`monthly_panel.npz`, 27 MB) is not stored here; `cdhe_analysis.py` re-creates it |
 | `figures/` | The eight figures of the paper at 600 dpi |
 
 ## Reproducing the analysis
