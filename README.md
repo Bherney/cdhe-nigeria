@@ -4,7 +4,7 @@ Code and data for the paper:
 
 > Waheeb TB. Warming without drying: an abrupt rise in compound drought–heatwave events across Nigeria, 1981–2025. Submitted to *Discover Earth Observation*.
 
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI_PLACEHOLDER.svg)](https://doi.org/ZENODO_DOI_PLACEHOLDER)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774094.svg)](https://doi.org/10.5281/zenodo.24774094)
 
 The study builds a daily standardised compound drought–heatwave index (SCDHI) for Nigeria on a 0.25° grid. It joins ERA5-Land root-zone soil moisture and maximum temperature through a Frank copula. From the index it detects events, labels them drought-led, heat-led or concurrent, tests trends (Hamed–Rao Mann–Kendall, Sen's slope, Benjamini–Hochberg FDR), measures land–atmosphere coupling, explains monthly compound days with XGBoost and SHAP, and checks the result against an independent SPEI-30 definition from CHIRPS rainfall.
 

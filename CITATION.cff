@@ -9,6 +9,8 @@ authors:
 version: 1.0.0
 date-released: 2026-12-03
 license: MIT
+doi: 10.5281/zenodo.24774094
+repository-code: "https://github.com/Bherney/cdhe-nigeria"
 keywords:
   - compound extremes
   - drought
