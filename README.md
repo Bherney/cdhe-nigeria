@@ -2,7 +2,7 @@
 
 Code and data for the paper:
 
-> Waheeb TB. Warming without drying: an abrupt rise in compound drought–heatwave events across Nigeria, 1981–2025. Submitted to *Discover Earth Observation*.
+> Waheeb TB. Spatio-temporal dynamics, land–atmosphere coupling and explainable machine-learning drivers of compound drought–heatwave events in Nigeria (1981–2025). Submitted to *Discover Earth Observation*.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774094.svg)](https://doi.org/10.5281/zenodo.24774094)
 
